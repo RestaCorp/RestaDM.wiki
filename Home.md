@@ -1,1 +1,1 @@
-Welcome to the RestaDM wiki!
+Добро пожаловать на сервер Resta DeathMatch
